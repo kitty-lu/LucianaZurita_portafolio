@@ -1,199 +1,119 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio - Vania Zurita</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
-        <div class="container">
-            <a class="navbar-brand" href="#page-top">Vania Zurita</a>
-            <div class="d-flex align-items-center">
-                <button id="darkModeToggle" class="btn btn-outline-primary me-2">
-                    <i class="fas fa-moon"></i>
-                </button>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-            </div>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#about">Sobre mí</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#projects">Proyectos</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#skills">Habilidades</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#social">Redes</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+}
 
-    <header class="hero" id="about">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-8" data-aos="fade-right">
-                    <h1>¡Hola! Soy Vania Zurita</h1>
-                    <p class="lead">Estudiante de Ingeniería en Ciencia de Datos e Inteligencia de Negocios de la Universidad del Valle (UNIVALLE)</p>
-                    <p>En mis tiempos libres me gusta dedicarme a varios pasatiempos, pero en el que más destaco es el modelaje profesional
-                        de pasarela, investigar sobre distintos tópicos de Modelos de Naciones Unidas en el mundo, ayudar a los animales de
-                        la calle, cosplay y más.</p>
-                </div>
-                <div class="col-lg-4" data-aos="fade-left">
-                    <div class="profile-image">
-                        <img src="galeria/perfil/perfilportafolio.jpg" 
-                             alt="Vania Zurita" 
-                             class="img-fluid rounded-circle">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
+.quote {
+    font-size: 1.1rem;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 15px;
+}
 
-    <section id="projects" class="section-padding">
-        <div class="container">
-            <h2 class="text-center mb-5" data-aos="fade-up">Proyectos</h2>
-            <div class="row">
-                <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="project-card">
-                        <div class="project-header" data-bs-toggle="collapse" data-bs-target="#project1">
-                            <h3>Modelos de Naciones Unidas</h3>
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                        <div class="collapse" id="project1">
-                            <div class="project-content">
-                                <p>Participé en variados Modelos de Naciones Unidas (MUNS) de distintas instituciones, llegando a participar internacionalmente representando a Bolivia como delegación.</p>
-                                <p>Obtuve certificaciones por excelencia, siendo el más destacado en MONTEMUN, que se llevó a cabo en Bogotá-Colombia obteniendo primer puesto en ONU Mujeres representando a Bolivia.</p>
-                                <p>De igual manera obtuve reconocimientos en mi institución académica por haberla representado en 20 Modelos entre 2021-2023 tanto nacionales como internacionales.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="project-card">
-                        <div class="project-header" data-bs-toggle="collapse" data-bs-target="#project2">
-                            <h3>Modelaje</h3>
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                        <div class="collapse" id="project2">
-                            <div class="project-content">
-                                <p>Participé en varias pasarelas siendo esta mi especialidad, trabajando y modelando para marcas reconocidas en Bolivia como "Khuyana", "Alvaro Fuentes", "Norma Mendoza", etc.</p>
-                                <p>Estuve en un certamen de belleza siendo este "Miss XV años", donde conseguí el título de "Miss Fashion Cochabamba".</p>
-                                <p>Actualmente participo en pasarelas benéficas o en la FEXCO como azafata.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="project-card">
-                        <div class="project-header" data-bs-toggle="collapse" data-bs-target="#project3">
-                            <h3>Docencia</h3>
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                        <div class="collapse" id="project3">
-                            <div class="project-content">
-                                <p>Actualmente soy maestra suplente de matemáticas de secundaria en FESA, y maestra de Cubo Rubik con niños de 8 a 13 años.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="400">
-                    <div class="project-card">
-                        <div class="project-header" data-bs-toggle="collapse" data-bs-target="#project4">
-                            <h3>Videojuegos (Proyecto final)</h3>
-                            <i class="fas fa-chevron-down"></i>
-                        </div>
-                        <div class="collapse" id="project4">
-                            <div class="project-content">
-                                <p>Es mi proyecto final de la materia de Programación Web, que realicé en tercer semestre y fue reconocido como uno de los mejores proyectos de la carrera.</p>
-                                <p><a href="https://video-juegos-1hl0.onrender.com" target="_blank" rel="noopener noreferrer">Ver la página desplegada</a></p>
-                                <p><a href="https://github.com/kitty-lu/Video-juegos" target="_blank" rel="noopener noreferrer">Ver el código en GitHub</a></p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+.author {
+    font-weight: bold;
+    color: #f39c12;
+    font-size: 1rem;
+}
 
-    <section id="skills" class="section-padding bg-light">
-        <div class="container">
-            <h2 class="text-center mb-5" data-aos="fade-up">Habilidades</h2>
-            <div class="row">
-                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="skill-card">
-                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python" class="skill-icon">
-                        <h4>Python</h4>
-                        <div class="progress">
-                            <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">90%</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="skill-card">
-                        <img src="https://upload.wikimedia.org/wikipedia/en/d/dd/MySQL_logo.svg" alt="MySQL" class="skill-icon">
-                        <h4>MySQL</h4>
-                        <div class="progress">
-                            <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">80%</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="skill-card">
-                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" class="skill-icon">
-                        <h4>Power BI</h4>
-                        <div class="progress">
-                            <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">80%</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+/* Articles Section */
+.articles {
+    margin: 40px 0;
+    text-align: center;
+}
 
- 
-    <section id="social" class="section-padding bg-light">
-        <div class="container">
-            <h2 class="text-center mb-5" data-aos="fade-up">Redes Sociales</h2>
-            <div class="social-icons text-center">
-                <a href="https://github.com/kitty-lu" target="_blank" class="social-icon" data-aos="zoom-in" data-aos-delay="100">
-                    <img src="galeria/lnks/github.png" alt="GitHub" width="50">
-                </a>
+.articles h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 30px;
+}
 
-                <a href="https://www.linkedin.com/in/lu-zurita-6468a4356" target="_blank" class="social-icon" data-aos="zoom-in" data-aos-delay="200">
-                    <img src="galeria/lnks/in.png" alt="LinkedIn" width="50">
+.articles-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    flex-wrap: wrap;
+}
 
-                </a>
-                <a href="mailto:vlucyzg@gmail.com" class="social-icon" data-aos="zoom-in" data-aos-delay="300">
-                    <img src="galeria/lnks/mail.png" alt="Email" width="50">
-                </a>
-            </div>
-        </div>
-    </section>
+.article-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 270px;
+    width: 100%;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left;
+}
 
-    <!-- Gallery Modal -->
-    <div class="modal fade" id="galleryModal" tabindex="-1">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-body">
-                    <img src="" class="img-fluid" id="modalImage">
-                </div>
-            </div>
-        </div>
-    </div>
+.article-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+}
 
+.article-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
 
-    <footer class="bg-dark text-white py-4">
-        <div class="container text-center">
-            <p>&copy; 2026 Vania Zurita - Todos los derechos reservados</p>
-        </div>
-    </footer>
+.article-summary {
+    font-size: 1rem;
+    color: #7f8c8d;
+    margin-bottom: 15px;
+}
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-    <script src="js/scripts.js"></script>
-</body>
-</html>
+.read-more {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #f39c12;
+    text-decoration: none;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+/* Contact Section */
+.contact-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    margin-top: 40px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact-form button {
+    background-color: #2c3e50;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #f39c12;
+}
+
+.container {
+    padding: 50px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #2c3e50;
+    color: white;
+    margin-top: 60px;
+}
