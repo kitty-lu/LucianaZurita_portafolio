@@ -65,16 +65,6 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
-    // Gallery Modal
-    const galleryItems = document.querySelectorAll('.gallery-item');
-    const modalImage = document.getElementById('modalImage');
-
-    galleryItems.forEach(item => {
-        item.addEventListener('click', () => {
-            const imgSrc = item.dataset.img;
-            modalImage.src = imgSrc;
-        });
-    });
 
     // Skills Animation
     const skillCards = document.querySelectorAll('.skill-card');
